@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Football GO ⚽</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <div class="stadium">
+    <img src="images/stadium.jpg" alt="stadium" class="bg">
+    <div class="players">
+      <imgid="player" src="images/ronaldo.png" class="character">
+      <imgsrc="images/goal.png" class="goal">
+      <imgsrc="images/ball.png" id="ball" class="ball">
+    </div>
+  </div>
+
+  <div class="hud">
+    <h1>⚽ Mini Football GO</h1>
+    <p id="stats">💰 Coins: 0 | 🎯 XP: 0</p>
+
+    <div class="buttons">
+      <button onclick="play('kick')">⚽ Kick</button>
+      <button onclick="play('dribble')">💨 Dribble</button>
+      <button onclick="play('defend')">🧤 Defend</button>
+    </div>
+
+    <p id="commentary"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
